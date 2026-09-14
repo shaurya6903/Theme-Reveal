@@ -103,7 +103,7 @@ export default function App() {
           >
             <div className="flex flex-col">
               <span className="text-[11px] tracking-[0.25em] uppercase font-bold text-white/50 mb-1 font-mono">
-                PROJECT GENEDIO
+                BRO JAM
               </span>
               <h2 className="text-3xl md:text-4xl lg:text-5xl font-black tracking-tighter leading-none italic text-white drop-shadow-md">
                 THEME
